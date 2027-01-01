@@ -1,4 +1,4 @@
-FROM debian:trixie-slim@sha256:a99cfc517144bc59b1978475ec53b46ecabec7e43635402ee5b77cc54cd1b20a AS builder
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS builder
 
 WORKDIR /app
 
@@ -12,7 +12,7 @@ RUN wget https://github.com/LukeMathWalker/cargo-chef/releases/latest/download/c
 
 # Builds Rust to wasm32-unknown-unknown for the browser. Projects pin their
 # wasm-bindgen crate to WASM_BINDGEN_VERSION, the CLI must match it exactly.
-FROM rust:slim@sha256:4cd829461bd5c4d511c32e269da9cb8929223b666519d8004e35fc8d1d771ab7
+FROM rust:slim@sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends curl ca-certificates just patch binaryen \

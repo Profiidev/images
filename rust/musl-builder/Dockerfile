@@ -3,7 +3,7 @@ ARG TARGETARCH
 ARG RUST_ARCH=${TARGETARCH/amd64/x86_64}
 ARG RUST_ARCH=${RUST_ARCH/arm64/aarch64}
 
-FROM debian:trixie-slim@sha256:f6b08b09a05725f9431502d3b5714f5c4576e82c1a84fa1debe0c24a7e0c3ec4 AS builder
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS builder
 
 WORKDIR /app
 
